@@ -29,4 +29,4 @@ For a correct close of the program:
 * `exit(0)`
 
 ### Event
-`mlx_hook(void *CONNECTION_ID, int EVENT, int MASK, int *(int FUNCTION()), void *PARAMETER)`: setting the `EVENT` and 'MASK` [check this page](https://harm-smits.github.io/42docs/libs/minilibx/events.html), it execute the code inside `FUNCTION`.
+`mlx_hook(void *CONNECTION_ID, int EVENT, int MASK, int *(int FUNCTION()), void *PARAMETER)`: setting the `EVENT` and `MASK` [check this page](https://harm-smits.github.io/42docs/libs/minilibx/events.html), it execute the code inside `FUNCTION`.
