@@ -8,7 +8,7 @@
 
 `mlx_get_data_addr(void *CONNECTION_ID, int *BITS_PER_PIXEL, int *SIZE_LINE, int *ENDIAN)`: this will get the image datas, that will allow us to draw on the window.
 
-The function to put pixels on the window implemented by library is obsolet
+The function to put pixels on the window implemented by library is obsolete, here is the working:
 ```
 void            my_mlx_pixel_put(t_data *data, int x, int y, int color)
 {
@@ -18,6 +18,8 @@ void            my_mlx_pixel_put(t_data *data, int x, int y, int color)
     *(unsigned int*)dst = color;
 }
 ```
+
+
 `mlx_loop(void *CONNECTION_ID)`: it keeps the connection works. without this, the window will be destroyed.
 For a correct close of the program:
 * clean the memory
