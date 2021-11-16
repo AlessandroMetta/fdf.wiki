@@ -5,11 +5,11 @@
 
 ## image handlers
 `mlx_new_image(void *CONNECTION_ID, int WIDTH, int HEIGHT)`: create an image, that will be than printed on the screen. It returns the address.
-***
+
 `mlx_put_image_to_window(void *CONNECTION_ID, void *WINDOW_ID, void *IMAGE_ID, int ORIGIN_X, int ORIGIN_Y)`: this will put the image on the specified window.
-***
+
 `mlx_get_data_addr(void *CONNECTION_ID, int *BITS_PER_PIXEL, int *SIZE_LINE, int *ENDIAN)`: this will get the image datas, that will allow us to draw on the window.
-***
+
 The function to put pixels on the window implemented by library is obsolete, here is the working:
 ```
 void            my_mlx_pixel_put(t_data *data, int x, int y, int color)
