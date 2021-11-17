@@ -5,4 +5,5 @@ To scale our map to be viewed completely on the window, we have simply find the 
 With this value, we can center and scale the map:
 
 `x' = x + (screen_width / 2)`
+
 `y' = y + ((screen_height + (map_height * scale_factor)) / 2)`
