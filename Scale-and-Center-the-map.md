@@ -2,7 +2,7 @@ To scale our map to be viewed completely on the window, we have simply find the 
 
 `scale_factor = ft_min((screen_width / map_width / 2), (screen_height / map_height / 2))`
 
-With this value, we can center and scale the map:
+With this value, to center the map with respect to the window:
 
 `x' = x + (screen_width / 2)`
 
