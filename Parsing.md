@@ -1,7 +1,3 @@
-Since we can't you any of the functions provided by the ordinary library, I decide to set the work in this way:
-
-1. `get_next_line` is deploy to take the line from the file;
-2. `ft_split` split the line in all the datas;
-3. `reallocate_map` add the new datas to the map.
-
-The only thing that we have to check is that the datas has to be inside the `int` values
+For the parsing, I decide to use an array, but since we have two value for every point, I implemented a structure of two integer.
+But before parsing we have to know how much space we have to allocate, se like first thing I open the file, get how many line there is in the file and then how many points.
+Then I reopen the file and parse it.
