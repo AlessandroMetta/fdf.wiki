@@ -8,5 +8,6 @@ typedef struct s_fdf
 }      t_fdf;
 ```
 
-But before parsing we have to know how much space we have to allocate, se like first thing I open the file, get how many line there is in the file and then how many points.
-Then I reopen the file and parse it.
+Before lexer, I decide to took the number of rows and columns of the map to allocate the matrix, opening the file and use gnl and word_counter, function already used in ft_split, and closing it.
+
+Then I reopen the file and lexer it.
